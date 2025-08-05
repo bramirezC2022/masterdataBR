@@ -1,0 +1,23 @@
+[  {
+    "data": {
+      "area": 564.13,
+      "fondo": 20,
+      "ancho": 30,
+      "estatus": "activo",
+      "id_pais": "06822528-865a-7986-8000-7ec7cb4e0d86",
+      "latitud": 10.423455,
+      "id_canal": "06822528-b2eb-7f9f-8000-d2d7037f3992",
+      "longitud": -87.422356,
+      "direccion": "Plaza Galpagos Via Tocumen, Panamá",
+      "id_cadena": "0682252e-8976-7981-8000-581451b106c2",
+      "id_formato": "06822528-ef7a-7b6c-8000-be177888ab24",
+      "fecha_cierre": "2029-12-01T00:00:00",
+      "unidad_medida": "metro",
+      "fecha_apertura": "2014-07-01T00:00:00"
+    },
+    "tags": [
+      "Registro_nuevo_br"
+    ],
+    "is_new": true
+  }
+]
